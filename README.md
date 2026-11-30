@@ -2,7 +2,7 @@
 Welcome to the general repository for the ForAct database. Resources related to project development will be posted here as they are generated. Code and a beta version of the database to be released in Fall 2027
 
 # AGU Fall Meeting 2026
-### Check out our poster here: 
+### Check out our poster here: https://github.com/American-Forests/ForAct/blob/main/AGU_2026_Poster.pdf
 ### There are lots of additional details could not fit on our poster. Here are some FAQs covering some of the content we did not have room for:  
 Q: What model/algorithm are you using for your classification? 
 
