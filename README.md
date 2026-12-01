@@ -28,7 +28,12 @@ A: Our base model contains 127 predictor values, from four different data source
     - Forest Type, based on the 2014 version of TreeMap
 
 Q: How are the metrics (accuracy, precision, recall, leak rate, macro vs overall) listed on your poster defined?
-- Accuracy = $`\frac{\text{Correct Predictions}}{\text{Total Predictions}}`$
+- Accuracy = $`\frac{\text{Correct Predictions}}{\text{Total Predictions}}`$ = $`\frac{\text{True Positives + True Negatives}}{\text{True Positives + True Negatives + False Positives + False Negatives}}`$
+- Precision = $`\frac{\text{Correct Predictions for a Class}}{\text{Total Predictions for a Class}}`$ = \frac{True Positives}{True Positives + False Positives}$
+- Recall = $`\frac{\text{Correct Predictions for a Class}}{\text{Total Occurrences of a Class}}`$ = \frac{True Positives}{True Positives + False Negatives}$
+- Leak Rate: Rate of "No Disturbance" observations incorrectly classified as belonging to the "Natural" or "Management" superclass
+- Overall (superclass level) statistics: The results from each subclass level statistic aggregated to the superclass level. Effetely weights each subclass by number of obervations
+- Macro (subclass level) statistics: Either the statistic at the subclass level or when aggregated to the superclass given equal weight to each subclass regardless of number of obervations
 
 
 Q: What is the source of the datasets listed on your poster?
