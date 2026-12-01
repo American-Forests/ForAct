@@ -28,9 +28,8 @@ A: Our base model contains 127 predictor values, from four different data source
     - Forest Type, based on the 2014 version of TreeMap
 
 Q: How are the metrics (accuracy, precision, recall, leak rate, macro vs overall) listed on your poster defined?
-- Accuracy:
- ```math
-  \(\frac{\text{Correct Predictions}}{\text{Total Predictions}}\)```
+- Accuracy = $`\frac{\text{Correct Predictions}}{\text{Total Predictions}}`$
+
 
 Q: What is the source of the datasets listed on your poster?
 
